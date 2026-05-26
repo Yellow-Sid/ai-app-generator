@@ -4,7 +4,7 @@
   "description": "Metadata-driven app runtime — POST a JSON config, get a working CRUD API",
   "main": "src/server.js",
   "scripts": {
-   "start": "node src/db/setup.js && node src/server.js"
+    "start": "node src/db/setup.js && node src/server.js",
     "dev": "nodemon src/server.js",
     "db:setup": "node src/db/setup.js"
   },
